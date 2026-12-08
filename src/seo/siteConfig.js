@@ -142,7 +142,7 @@ export const CONTACT = {
     organisation: SITE_NAME,
     phone: '+91 93237 93229',
     phoneE164: '+919323793229',
-    email: 'contact@sanjayachhra.com',
+    email: 'office@sanjayachhra.com',
     streetAddress: 'Office No. 401, Neptune Flying Colors, Mulund (West)',
     addressLocality: 'Mumbai',
     addressRegion: 'Maharashtra',

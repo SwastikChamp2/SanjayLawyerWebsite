@@ -43,7 +43,7 @@ export default function Footer() {
                 </Reveal>
                 <Reveal delay={0.15} variant="fade">
                     <p className="mt-6 text-[12.5px] leading-[1.6] text-[#7f959e] max-w-[900px]">
-                        Adv. Sanjay N. Achhra · Enrolment No. {site.enrolment} · Bar Council of Maharashtra &amp; Goa. This website is for information only, in accordance with Rule 36 of the Bar Council of India Rules, and does not constitute advertisement, solicitation or legal advice. © {new Date().getFullYear()} Sanjay Achhra Law Chambers.
+                        Adv. Sanjay N. Achhra · Bar Council of Maharashtra &amp; Goa. This website is for information only, in accordance with Rule 36 of the Bar Council of India Rules, and does not constitute advertisement, solicitation or legal advice. © {new Date().getFullYear()} Sanjay Achhra Law Chambers.
                     </p>
                 </Reveal>
             </div>

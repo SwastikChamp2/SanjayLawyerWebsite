@@ -4,10 +4,10 @@ import monogram from './assets/images/monogram.svg';
 
 // Site-wide settings (were Ghost @custom.* values) — edit these.
 export const site = {
-    enrolment: 'MAH/12289/2026',
+    enrolment: '',
     phone: '+91 93237 93229',
-    email: 'contact@sanjayachhra.com',
-    officeAddress: 'Office No 401,Neptune Flying Colors, Mulund (W), Mumbai',
+    email: 'office@sanjayachhra.com',
+    officeAddress: 'Office No 401, Neptune Flying Colors, Mulund (W), Mumbai',
     showPreviewRibbon: false,
 };
 

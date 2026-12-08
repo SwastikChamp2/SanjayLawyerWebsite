@@ -29,7 +29,7 @@ export default function Header() {
             {/* Top bar */}
             <div className="bg-navy-deep text-[#9fb2ba] text-[12.5px] tracking-[.06em] border-b border-gold/20">
                 <div className="wrap flex justify-between gap-4 py-2 max-[700px]:justify-center">
-                    <span className="max-[700px]:hidden">Advocate, High Court · Enrolment No. {site.enrolment} · Bar Council of Maharashtra &amp; Goa</span>
+                    <span className="max-[700px]:hidden">Advocate, High Court · Bar Council of Maharashtra &amp; Goa</span>
                     <a href={`tel:${site.phone}`} className="text-gold no-underline whitespace-nowrap">{site.phone}</a>
                 </div>
             </div>

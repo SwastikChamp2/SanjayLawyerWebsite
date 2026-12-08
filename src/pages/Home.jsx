@@ -17,17 +17,17 @@ import {
 import { webPageSchema } from '../seo/schemas';
 
 const timeline = [
-    ['1999', 'Joined the Income Tax Department', 'Mumbai'],
-    ['2000', 'B.Com.', 'University of Mumbai'],
-    ['2007', 'LL.B.', 'University of Mumbai'],
-    ['2011', 'Diploma in Cyber Law', 'Asian School of Cyber Laws'],
-    ['2024', 'LL.M.', 'University of Mumbai'],
-    ['2026', 'Enrolled as Advocate', `Bar Council of Maharashtra & Goa · ${site.enrolment}`],
-    ['Now', 'Research Scholar, Ph.D. in Law', 'University of Mumbai'],
+    ['', 'Joined the Income Tax Department', 'Mumbai'],
+    ['', 'B.Com.', 'University of Mumbai'],
+    ['', 'LL.B.', 'University of Mumbai'],
+    ['', 'Diploma in Cyber Law', 'Asian School of Cyber Laws'],
+    ['', 'LL.M.', 'University of Mumbai'],
+    ['', 'Enrolled as Advocate', `Bar Council of Maharashtra & Goa · ${site.enrolment}`],
+    ['', 'Research Scholar, Ph.D. in Law', 'University of Mumbai'],
 ];
 
 const creds = [
-    ['1999 – 2026', 'Income Tax Department'],
+    ['27+ Years', 'Income Tax Department'],
     ['LL.M.', 'University of Mumbai'],
     ['C.S.', 'Executive, ICSI'],
     ['Cyber Law', 'Diploma, ASCL'],
@@ -197,7 +197,7 @@ export default function Home() {
                         <Reveal delay={0.3} className="[&>p]:mb-[18px] [&>p]:text-[#33434b] [&>p:first-child]:font-serif [&>p:first-child]:text-[26px] [&>p:first-child]:leading-[1.4] [&>p:first-child]:text-navy">
                             {/* Replace with "about" page content (was Ghost {{#get "pages" filter="slug:about"}}) */}
                             <p>After 27 years with the Income Tax Department, Mumbai, Adv. Sanjay Achhra now practises before the tax tribunals and the Bombay High Court.</p>
-                            <p>Add the fuller profile text here.</p>
+
                         </Reveal>
                     </div>
                     <ol ref={tlRef} className="relative list-none pl-[30px]">
