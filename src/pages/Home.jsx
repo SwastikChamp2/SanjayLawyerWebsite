@@ -17,7 +17,7 @@ import {
 import { webPageSchema } from '../seo/schemas';
 
 const timeline = [
-    ['', 'Joined the Income Tax Department', 'Mumbai'],
+    ['June 1999 - July 2026', 'Joined the Income Tax Department', 'Mumbai'],
     ['', 'B.Com.', 'University of Mumbai'],
     ['', 'LL.B.', 'University of Mumbai'],
     ['', 'Diploma in Cyber Law', 'Asian School of Cyber Laws'],

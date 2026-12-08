@@ -17,6 +17,7 @@ export const nav = [
     { label: 'Practice', to: '/practice/' },
     { label: 'Approach', to: '/approach/' },
     { label: 'Articles', to: '/article/' },
+    { label: 'Careers', to: '/careers/' },
     { label: 'Contact', to: '/#contact' },
 ];
 
